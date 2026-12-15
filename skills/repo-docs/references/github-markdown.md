@@ -34,7 +34,7 @@ Prefer plain text if remote badges are prohibited or noisy. An unlinked compatib
 
 Introduce what to notice, show the result, then give the supporting details. Crop to the relevant state without hiding context needed to interpret it. Check for personal information in title bars, tabs, paths and logs. Match the interface language and current version. Never present a mockup as a capture.
 
-- For a simple, full-width image, use `![Receipt list grouped by date](docs/images/results.png)`. Describe the useful visible state. For a linked image, convey what opening it does.
+- For a simple image, use `![Receipt list grouped by date](docs/images/results.png)`. This syntax leaves sizing to the renderer. Describe the useful visible state. For a linked image, convey what opening it does.
 - For a single screenshot with a width limit, wrap an `<img>` in `<p align="center">`. Avoid fixing both dimensions when the aspect ratio may change.
 - For light and dark assets use `<picture>` with a fallback. Verify each source independently.
 

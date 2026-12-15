@@ -30,13 +30,13 @@ Offer these choices when they help. A short answer may already be enough.
 - **Start.** Put the current goal and one recommended next action early. If alternatives change the outcome, name the deciding tradeoff. Defer optional branches without concealing hazards.
 - **Stay oriented.** Give each section a recognizable task name. Keep the needed value, instruction and success signal together. Prefer a still image or text summary to competing loops. Do not encode status by color alone.
 - **Clarify.** Ask one consequential question at a time when possible. Carry forward decisions already made. Do not ask someone to repeat context you can inspect.
-- **Pause.** At a natural stopping point, record what was confirmed, what remains and where to resume. Keep new ideas separate so they do not displace the current goal.
-- **Resume.** Recheck the current state, then name the file, heading or screen and next action. State whether the reader needs to reply. Skip repetitive progress messages that contain no change.
+- **Pause.** At a natural stopping point, record what was confirmed, what remains and where to resume. Keep new ideas separate so they do not displace the current goal. Skip repetitive progress messages that contain no change.
+- **Resume.** Recheck the current state, then name the file, heading or screen and next action. Link to the section when possible. Keep the destination's exact heading across languages so the reader can search for it. State whether the reader needs to reply.
 
 A handoff can fit into a single paragraph.
 
 > The download links work on both pages. Resume at “Install on Windows” in the English README. The package name still needs checking against the release assets. No reply needed yet.
 
-> 两个下载链接都能打开。回来后从英文 README 的“Windows 安装”小节继续，对照发布附件核对文件名。暂时不用回复。
+> 两个页面上的下载链接都能打开。回来后从英文 README 的“Install on Windows”小节继续，对照发布附件核对包名。暂时不用回复。
 
 A useful test from [W3C cognitive accessibility guidance](https://www.w3.org/TR/coga-usable/) is to interrupt the task briefly. Can a reader return to the current section and recover the next action without reconstructing the entire conversation?

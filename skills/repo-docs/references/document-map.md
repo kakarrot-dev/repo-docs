@@ -15,6 +15,8 @@ These are choices for different jobs. Keep the project's existing names, locatio
 | How do I try it? | Put one documented path first. Mark other paths as alternatives. Name prerequisites, where to run it, and how to tell it worked. |
 | Where can I go next? | Link to the next likely task, a specific troubleshooting section, contribution instructions and the actual license when present. |
 
+Read only as far as the first copy button. If a reader could install for the wrong platform, client or scope, move that choice above the command. Keep each alternative independently copyable. After the command, show one way to check the result in the same scope.
+
 For collections, lead with the items people came to browse. For visual tools, a preview can be more persuasive than a feature list. For an existing expert audience, preserve quick access to the reference. Do not require a logo, hero, sponsorship block, translations or a fixed section order.
 
 ## Separate following along from looking up
