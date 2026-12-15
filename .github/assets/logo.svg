@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-labelledby="title">
+  <title id="title">Repo Docs</title>
+  <rect width="100" height="100" rx="23" fill="#fff8e9"/>
+  <rect x="2" y="2" width="96" height="96" rx="21" fill="none" stroke="#ecdfc4" stroke-width="2"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M29 15h25l17 17v43a6 6 0 0 1-6 6H29a6 6 0 0 1-6-6V21a6 6 0 0 1 6-6Z" fill="#fffdf7" stroke="#403d36" stroke-width="4"/>
+    <path d="M54 15v13a4 4 0 0 0 4 4h13Z" fill="#e3ac4c" stroke="#403d36" stroke-width="4"/>
+    <path d="M34 32h9M34 45h25M34 56h11" fill="none" stroke="#22665d" stroke-width="4"/>
+    <circle cx="68" cy="68" r="21" fill="#22665d" stroke="#fff8e9" stroke-width="3"/>
+    <path d="m59 68 6 6 12-13" fill="none" stroke="#fff8e9" stroke-width="5"/>
+  </g>
+</svg>

@@ -1,4 +1,5 @@
 <div align="center">
+  <img src=".github/assets/logo.svg" alt="Repo Docs logo" width="88" height="88">
   <h1>Repo Docs</h1>
   <p><b>Use Codex or Claude Code to spot where readers get stuck in your README.</b></p>
   <p>English · <a href="README_CN.md">简体中文</a></p>

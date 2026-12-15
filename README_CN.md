@@ -1,4 +1,5 @@
 <div align="center">
+  <img src=".github/assets/logo.svg" alt="Repo Docs 标志" width="88" height="88">
   <h1>Repo Docs</h1>
   <p><b>用 Codex 或 Claude Code 找出读者照着 README 操作时会卡在哪一步。</b></p>
   <p><a href="README.md">English</a> · 简体中文</p>
