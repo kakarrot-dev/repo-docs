@@ -79,6 +79,7 @@ $repo-docs 对照仓库检查 README 的安装命令、链接和徽章。
 | 想做什么 | 可以这样说 |
 | --- | --- |
 | 写上手指南 | 只改第一次运行这一节。把前置条件放在命令前，告诉我跑完去哪里找结果。 |
+| 审查 GitHub Topics | 对照 README 和能跑通的示例，看看现有标签哪些该保留、哪些建议移除，还缺哪些。说明理由，先别改设置。 |
 | 整理图文排版 | 检查图片路径、替代文字和深色模式下的图片。折叠长日志，重要提醒留在操作旁边。 |
 | 写发布说明 | 对比两个已发布版本，只写已经发布、用户能感受到的变化。 |
 | 做 ADHD 友好的交接 | 把讨论压成一段。说清已确认的结果、下次从哪里继续，以及现在需不需要我回复。 |
@@ -88,6 +89,7 @@ $repo-docs 对照仓库检查 README 的安装命令、链接和徽章。
 [入口文件](skills/repo-docs/SKILL.md) 区分审查、起草和直接修改。具体任务只读取相关指南。
 
 - [文件和目录](skills/repo-docs/references/document-map.md) 包括仓库简介、README、教程、FAQ 和贡献者文档。
+- [GitHub Topics](skills/repo-docs/references/github-topics.md) 介绍怎么选读者会搜的词。获得授权后，助手可以更新标签，再核对 GitHub 实际保存的结果。
 - [GitHub 排版](skills/repo-docs/references/github-markdown.md) 包括徽章、截图、键帽、代码块、表格和 Mermaid 流程图。
 - [文风与交接](skills/repo-docs/references/voice-and-handoffs.md) 包括中英文示例、反馈回复和中断后的接续方式。
 

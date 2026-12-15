@@ -79,6 +79,7 @@ If the list shows no entry for your agent, check the project directory, scope an
 | Goal | Ask your agent |
 | --- | --- |
 | Write a quickstart | Rewrite only the first-run section. Keep the prerequisites visible and show where the output appears. |
+| Review GitHub Topics | Check the current topics against the README and working examples. Which would you keep, add or remove, and why? Leave settings unchanged. |
 | Improve a visual guide | Check image paths, alt text and dark-mode assets. Put optional logs in a disclosure and keep warnings visible. |
 | Write release notes | Compare the two published versions. Describe user-visible changes and keep unreleased work out. |
 | Make a handoff ADHD-friendly | Summarize the discussion in one paragraph. Say what is verified, exactly where to resume, and whether anyone needs to reply. |
@@ -88,6 +89,7 @@ If the list shows no entry for your agent, check the project directory, scope an
 The [entry point](skills/repo-docs/SKILL.md) distinguishes review, draft and edit requests. It loads the relevant guide for the job.
 
 - [Document map](skills/repo-docs/references/document-map.md) covers About, README, guides, FAQs and contributor files.
+- [GitHub Topics](skills/repo-docs/references/github-topics.md) explains how to pick search terms. With your permission, the agent can update the topics and verify what GitHub saved.
 - [GitHub Markdown](skills/repo-docs/references/github-markdown.md) includes badges, screenshots, keyboard shortcuts, code blocks, tables and Mermaid diagrams.
 - [Voice and handoffs](skills/repo-docs/references/voice-and-handoffs.md) includes English and Chinese examples, feedback and interrupted work.
 
