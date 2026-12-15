@@ -1,6 +1,6 @@
 ---
 name: repo-docs
-description: Write, review, or reorganize GitHub repository documentation, including README and About copy, quickstarts, FAQs, contribution guides, release notes, and issue or PR handoffs. Use for GitHub Markdown layouts, bilingual docs, or ADHD-friendly project instructions. 适用于仓库文档、README 排版、开源项目文案、发布说明与协作交接。Skip general copywriting and implementation work.
+description: Write, review, or reorganize GitHub repository documentation, including README and About copy, quickstarts, FAQs, contribution guides, release notes, and issue or PR handoffs. Select, audit, or configure GitHub repository topics. Use for GitHub Markdown layouts, bilingual docs, or ADHD-friendly project instructions. 适用于仓库文档、README 排版、GitHub Topics 选取与配置、开源项目文案、发布说明与协作交接。Skip general copywriting and implementation work.
 license: MIT
 ---
 
@@ -11,7 +11,8 @@ Help a reader reach one real outcome and find their place again after an interru
 ## Choose the deliverable
 
 - **Review** when asked to assess, diagnose, or suggest. Leave files alone. Lead with the biggest obstacle to the reader, point to the file and heading or line, explain the consequence, and show the smallest useful fix. Distinguish broken instructions from taste. If nothing material is wrong, say so.
-- **Draft** when asked for copy or a plan. Return the actual requested text or outline in chat. Treat About text, topics, issue replies, and release announcements as drafts unless the user also asks to publish.
+- **Draft** when asked for copy or a plan. Return the actual requested text or outline in chat. Treat About text, issue replies, and release announcements as drafts unless the user also asks to publish.
+- **GitHub Topics** are repository metadata. Suggest or audit them in chat by default. Only change them when the user authorizes configuration for the target repository and applicable rules allow it. A README edit alone gives no such permission.
 - **Edit** when asked to make changes. Patch the requested files in their existing structure. Preserve working links, anchors, notices, examples and translations. If a generated file needs editing, find the source first. Keep unrelated changes out of the diff.
 
 ## Establish the facts
@@ -25,6 +26,7 @@ When evidence is missing, write the part you can support. Keep uncertainty in th
 ## Read only the relevant guides
 
 - [File roles and page structure](references/document-map.md) for a homepage, docs tree, onboarding, lookup page, project files, or contribution and release flow.
+- [GitHub Topics](references/github-topics.md) for evidence-based selection, preserving existing topics, applying authorized changes and checking the saved result.
 - [GitHub Markdown and visuals](references/github-markdown.md) for links, badges, images, screenshot grids, commands, diagrams and rendering checks.
 - [Voice and accessible collaboration](references/voice-and-handoffs.md) for rewrites, localization, ADHD-friendly instructions, issue responses, status updates and handoffs.
 

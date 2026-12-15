@@ -4,7 +4,7 @@ These are choices for different jobs. Keep the project's existing names, locatio
 
 ## The front door
 
-**About.** Lead with what someone can do or get. Mention platform or audience when it changes the decision to try it. Use topics for searchable vocabulary such as the task, file format, or platform. Check that a linked homepage is actually maintained.
+**About.** Lead with what someone can do or get. Mention platform or audience when it changes the decision to try it. [Choose GitHub Topics](github-topics.md) for searchable terms such as the task, file format, or platform. Check that a linked homepage is actually maintained.
 
 **README.** Aim for a reader to recognize the product and find a first action within about 30 seconds. Keep an example that proves the result even if it takes space.
 
