@@ -16,9 +16,13 @@ One project title is usually enough. Use `##` for tasks, `###` for branches. Avo
 
 Leave a blank line before returning to Markdown. Use a short language row with the current language unlinked. Follow the repository's locale naming and order. A link to `docs/faq.md` from the root becomes `faq.md` from `docs/README.md`. Prefer a small linked task list to a long automatic-looking index on a short page.
 
+## Project logo
+
+Check the first screen of each README language. A banner, screenshot or icon elsewhere in the repository does not establish that the header shows a logo. Reuse the project's own mark when available. If an original mark is requested, prefer a small, readable design that also works on dark backgrounds. Keep its file in the repository and use a relative path. Verify the rendered size, image path and alternative text. Keep a searchable project title.
+
 ## Badges and links
 
-A badge should answer a question or lead somewhere useful. Check the destination and image separately. Keep a consistent visual style. Do not invent build, package or coverage badges. A tag and a published release can report different versions. A static license badge needs an actual matching license.
+A badge should answer a question or lead somewhere useful. Check the destination and image separately. Keep a consistent visual style across languages. Never send internal names or private metrics to an external badge service. Do not invent build, package or coverage badges. A tag and a published release can report different versions. A static license badge needs an actual matching license.
 
 The example shows how to nest a badge in a link for a project that already has an MIT license at `LICENSE`.
 

@@ -30,6 +30,12 @@ When evidence is missing, write the part you can support. Keep uncertainty in th
 - [GitHub Markdown and visuals](references/github-markdown.md) for links, badges, images, screenshot grids, commands, diagrams and rendering checks.
 - [Voice and accessible collaboration](references/voice-and-handoffs.md) for rewrites, localization, ADHD-friendly instructions, issue responses, status updates and handoffs.
 
+## Review multiple repositories
+
+Start with the full list in scope. Include private repositories and the owner's profile when the user asks for all their projects. Check the live Topics and each root README, including translations. Record the logo and badges separately for each language. Distinguish missing, broken, intentionally omitted and unverified items. Flag gaps before declaring the review complete.
+
+Report coverage with denominators. For example, adding Topics to 3 repositories can bring coverage to 8 of 8 if 5 already had them. Count README language variants separately. Keep private project details in the owner's report.
+
 ## Check the result
 
 1. **First use.** Can a newcomer see the outcome, the prerequisite, one next action and a visible success condition? For reference material, try finding a specific option or error instead.

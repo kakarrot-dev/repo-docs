@@ -19,6 +19,12 @@ Prefer established, distinct terms. Drop speculative integrations, roadmap featu
 
 **Check the final set.** Use lowercase letters, digits and hyphens, up to 50 characters per name and 20 unique topics per repository. Topic names are public even for private repositories. Exclude confidential names, internal identifiers and personal information. See [GitHub's topic rules](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics).
 
+## Check coverage across repositories
+
+Compare the actual Topics on every repository in scope with the planned set. Keep existing relevant terms, and use generic, evidence-backed terms for private projects. A profile README can use `github-profile` and `profile-readme`. If safe, accurate terms are unavailable, flag the gap. A README keyword list does not count as GitHub Topics.
+
+After saving, report how many repositories already had Topics, how many gained them, and how many still have none or could not be verified. Check that descriptions, websites and visibility were preserved unless explicitly in scope.
+
 ## Recommend or apply
 
 For a recommendation, give a copyable, space-separated line and a brief reason for any non-obvious choice. For an audit, distinguish what to keep, add and consider removing. Flag an unknown baseline instead of treating it as empty. Stop here for a read-only request.
