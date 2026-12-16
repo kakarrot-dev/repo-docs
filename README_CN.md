@@ -1,7 +1,7 @@
 <div align="center">
   <img src=".github/assets/logo.svg" alt="Repo Docs 标志" width="88" height="88">
   <h1>Repo Docs</h1>
-  <p><b>说清项目是做什么的，就能拿到根目录规划、仓库简介和完整的 README。</b></p>
+  <p><b>介绍你的项目，拿到根目录规划、仓库简介，以及 README.md 和 AGENTS.md 成稿。</b></p>
   <p><a href="README.md">English</a> · 简体中文</p>
   <a href="skills/repo-docs/SKILL.md"><img src="https://img.shields.io/badge/Agent_Skill-repo--docs-146c60?style=flat-square" alt="查看 repo-docs 技能说明"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-2563a6?style=flat-square" alt="MIT 许可证"></a>
@@ -20,12 +20,13 @@ Repo Docs 是给 Codex 和 Claude Code 用的技能。新项目可以从一句�
 ```text
 小院日历/
 ├── README.md        填写说明和示例
+├── AGENTS.md        表格维护与打印检查
 ├── sheets/          每月的记录表
 ├── .github/assets/  Logo 和徽章
 └── Changelog.md     表格修订记录
 ```
 
-**GitHub 简介**可以写成「给阳台种菜的人用的月度记录表，打印出来就能记下每次播种、浇水和采收。」完整的 README 还会给出填写示例，让读者知道一张表该怎么用。
+**GitHub 简介**可以写成「给阳台种菜的人用的月度记录表，打印出来就能记下每次播种、浇水和采收。」`README.md` 给读者示范如何填写。`AGENTS.md` 提醒助手修改栏目时同步更新填写示例，并在打印预览里检查栏目名称是否显示完整。
 
 ## 安装
 
@@ -70,7 +71,7 @@ $repo-docs 小院日历是一套给阳台种菜的人用的月度记录表，打
 /repo-docs 小院日历是一套给阳台种菜的人用的月度记录表，打印后可以记录播种、浇水和采收。
 ```
 
-对话里会依次出现带用途说明的完整根目录树、一句可粘贴到 GitHub About 的简介，以及可直接使用的 `README.md` 成稿。项目文件保持原样。
+对话里会依次出现带用途说明的完整根目录树、一句可粘贴到 GitHub About 的简介，以及 `README.md` 和 `AGENTS.md` 两份独立成稿。项目文件保持原样。
 
 <details>
 <summary>找不到技能怎么办？</summary>
@@ -87,7 +88,10 @@ $repo-docs 小院日历是一套给阳台种菜的人用的月度记录表，打
 $repo-docs 按刚才的方案生成 .github/assets/logo.svg，把它放在 README.md 开头并写入正文。其他文件保持原样。
 ```
 
-每次初始化仓库或完善整仓文档时，**Logo、徽章和 GitHub Topics** 都是[必选验收项](skills/repo-docs/references/repository-checklist.md)。助手会逐个检查根目录下各语言版本 README 的 Logo 和徽章链接，核对仓库当前的 Topics，并逐项说明现状、建议保留或调整的配置及理由。无法读取线上 Topics 时，会标明“未核验”，并根据项目实际功能推荐候选词。只有你明确授权后，助手才会修改 Topics。
+每次初始化仓库或完善整仓文档时，**根目录 AGENTS.md、Logo、徽章和 GitHub Topics** 都是[必选验收项](skills/repo-docs/references/repository-checklist.md)。
+
+- **AGENTS.md** 必须列入根目录树。助手会检查现有文件，保留有效约定，按项目实际情况给出[完整成稿](skills/repo-docs/references/document-map.md#root-agentsmd)。即使无需修改，也会给出全文。只有项目介绍时，助手会标明现状未核验，按规划路径给出具体的手工检查方法。
+- **Logo、徽章和 Topics** 逐项说明现状、建议和理由。助手会检查各语言版本 README 的 Logo 和徽章链接，核对仓库当前的 Topics。无法读取线上 Topics 时，会标明“未核验”，并根据项目实际功能推荐候选词。只有你明确授权后，助手才会修改 Topics。
 
 已有 Logo 会优先沿用。新 Logo 默认使用 [Claude Cream 设计令牌](https://github.com/kakarrot-dev/claude-cream/blob/main/tokens/tokens.json)，图案取自项目用途。例如 Repo Docs 把目录树画在翻开的书页上。目录规划不会自动移动代码、创建空目录或修改 GitHub 简介。
 

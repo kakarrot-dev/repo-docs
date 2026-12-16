@@ -4,6 +4,7 @@
 
 ## 2026-12-16
 
+- Every root plan, initialization and full refresh now includes a check of the root `AGENTS.md` and a [complete draft tailored to the project](skills/repo-docs/references/document-map.md#root-agentsmd). Existing rules that still apply are preserved.
 - A project description now gives you a complete root directory plan, GitHub About copy and a full README in chat. Repo Docs writes files only when explicitly requested.
 - The new Repo Docs logo pairs a directory tree with an open book. New logo proposals use the Claude Cream palette by default.
 - Every initialization and full documentation refresh now requires a check and a recommendation for the logo and linked badges in each root README language and for GitHub Topics on each repository. Changing Topics still requires authorization.
