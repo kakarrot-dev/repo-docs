@@ -4,6 +4,7 @@
 
 ## 2026-12-16
 
+- Both READMEs now describe the skill's inputs, four outputs, repository checks and write permissions directly, without sample projects or prompts.
 - Both READMEs now show separate checks for project and global installs and a Claude Code example for initializing a repository. GitHub About and Topics now highlight repository planning and `AGENTS.md` drafts.
 - Every root plan, initialization and full refresh now includes a check of the root `AGENTS.md` and a [complete draft tailored to the project](skills/repo-docs/references/document-map.md#root-agentsmd). Existing rules that still apply are preserved.
 - A project description now gives you a complete root directory plan, GitHub About copy and a full README in chat. Repo Docs writes files only when explicitly requested.
