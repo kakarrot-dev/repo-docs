@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-labelledby="title">
   <title id="title">Repo Docs</title>
-  <rect width="100" height="100" rx="23" fill="#fff8e9"/>
-  <rect x="2" y="2" width="96" height="96" rx="21" fill="none" stroke="#ecdfc4" stroke-width="2"/>
-  <g stroke-linecap="round" stroke-linejoin="round">
-    <path d="M29 15h25l17 17v43a6 6 0 0 1-6 6H29a6 6 0 0 1-6-6V21a6 6 0 0 1 6-6Z" fill="#fffdf7" stroke="#403d36" stroke-width="4"/>
-    <path d="M54 15v13a4 4 0 0 0 4 4h13Z" fill="#e3ac4c" stroke="#403d36" stroke-width="4"/>
-    <path d="M34 32h9M34 45h25M34 56h11" fill="none" stroke="#22665d" stroke-width="4"/>
-    <circle cx="68" cy="68" r="21" fill="#22665d" stroke="#fff8e9" stroke-width="3"/>
-    <path d="m59 68 6 6 12-13" fill="none" stroke="#fff8e9" stroke-width="5"/>
+  <rect width="128" height="128" rx="28" fill="#f5f3e9"/>
+  <path fill="#29271d" d="M15 35Q15 34 16 33.5C28 27 49 26 62 35V100C49 92 32 92 17 98Q15 99 15 96Z"/>
+  <path fill="#b7791f" d="M66 35Q73 30 84 29V46L91 40L98 46V29Q106 30 112 33.5Q113 34 113 35V96Q113 99 111 98C96 92 79 92 66 100Z"/>
+  <g fill="#f5f3e9">
+    <path d="M28 46V79H48M28 61H48" fill="none" stroke="#f5f3e9" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="23" y="41" width="10" height="10" rx="2"/>
+    <rect x="42" y="55" width="12" height="12" rx="2"/>
+    <rect x="42" y="73" width="12" height="12" rx="2"/>
   </g>
 </svg>
