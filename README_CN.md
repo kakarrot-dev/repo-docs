@@ -83,7 +83,9 @@ $repo-docs 对照仓库检查 README 的安装命令、链接和徽章。
 $repo-docs 初始化仓库文档，检查新读者打开首页能看到什么，列出还没通过的检查。只在本地修改。
 ```
 
-[初始化与验收清单](skills/repo-docs/references/repository-checklist.md)默认包括根目录 README、项目 Logo、可点击的徽章和 `Changelog.md`。已有标志和变更日志会沿用，私有项目的徽章保存在仓库内。助手会逐个检查各语言首页，说明完成了哪些验证。只要求审查时保留文件原样，局部修改也只处理指定范围。
+每次初始化仓库或完善整仓文档时，**Logo、徽章和 GitHub Topics** 都是[必选验收项](skills/repo-docs/references/repository-checklist.md)。助手会逐个检查根目录下各语言版本 README 的 Logo 和徽章链接，核对仓库当前的 Topics，并逐项说明现状、建议保留或调整的配置及理由。无法读取线上 Topics 时，会标明“未核验”，并根据项目实际功能推荐候选词。只有你明确授权后，助手才会修改 Topics。
+
+助手默认会创建或修复根目录 README、Logo、徽章和 `Changelog.md`，沿用已有标志和变更日志。私有项目的徽章保存在仓库内。只要求审查时保留文件原样，局部修改也只处理指定范围。
 
 ## 还可以怎么用
 

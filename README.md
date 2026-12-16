@@ -84,7 +84,9 @@ $repo-docs Initialize the repository documentation. Check what a first-time
 reader sees and report any gaps. Keep the changes local.
 ```
 
-The [checklist](skills/repo-docs/references/repository-checklist.md) covers the root README, a project logo, linked badges and `Changelog.md`. Existing marks and changelog names are reused. For private projects, badge images stay in the repository. The agent checks each README language separately and reports which checks it could run. A review stays read-only, and a small edit stays within the section you named.
+The [acceptance checklist](skills/repo-docs/references/repository-checklist.md) requires **logo, badge and GitHub Topics** checks every time you initialize a repository or refresh its documentation as a whole. The agent checks the logo and badge links in each root README language and the live Topics for each repository. For each item, it reports the current state, what to keep or change and why. If it can't read the live Topics, it marks them unverified and suggests terms based on the project's features. It changes Topics only with your permission.
+
+By default, the agent creates or repairs the root README, logo, badges and `Changelog.md`. Existing marks and changelog names are reused. For private projects, badge images stay in the repository. A review stays read-only, and a small edit stays within the section you named.
 
 ## Other ways to use it
 
