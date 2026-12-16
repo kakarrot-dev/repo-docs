@@ -17,7 +17,9 @@ Help a reader reach one real outcome and find their place again after an interru
 
 ## Initialize or complete repository documentation
 
-For a new repository, a documentation overhaul, or a request to complete an existing repository, follow the [initialization and acceptance checklist](references/repository-checklist.md). By default, create or repair the root `README.md`, a visible logo and linked badges in each root README language, and a linked `Changelog.md`. Respect explicit exclusions and existing equivalents.
+Every time you initialize a repository or improve its documentation as a whole, follow the [initialization and acceptance checklist](references/repository-checklist.md). **Always check the project logo and linked badges in each root README language and the live GitHub Topics for each repository.** For each of the three, report the current state, what to keep or change and why, even when everything already fits.
+
+By default, create or repair the root `README.md`, a visible logo and linked badges in each root README language, and a linked `Changelog.md`. Respect explicit exclusions and existing equivalents. Recommend Topics in chat unless the user authorizes a change.
 
 Use the same acceptance checks for a repository audit, even for one repository. Keep reviews read-only and drafts in chat. For a targeted edit, check only the requested scope. Documentation work alone does not authorize publishing, changing repository settings, or choosing a license.
 
@@ -47,6 +49,6 @@ Report coverage with denominators. For example, adding Topics to 3 repositories 
 1. **First use.** Can a newcomer see the outcome, the prerequisite, one next action and a visible success condition? For reference material, try finding a specific option or error instead.
 2. **Recovery.** Can someone resume from a heading without rereading the discussion? Keep warnings next to the action they govern. Put optional depth behind a descriptive link or disclosure.
 3. **Accuracy.** Recheck changed claims, relative paths from each file, heading anchors, example inputs and outputs, and language switches. Review rendered Markdown when layout matters. Read the final diff before reporting edits.
-4. **Repository acceptance.** For initialization, full refreshes and audits, report the README, logo, badges and changelog separately. Identify omissions and unverified checks even when the link check passes.
+4. **Repository acceptance.** For initialization, full refreshes and audits, report the README, logo, badges, GitHub Topics and changelog separately. Do not mark acceptance complete if the logo, badges or Topics lack a check or recommendation. Flag gaps and unverified checks even when the link check passes.
 
 Return the result first. For edits, name the changed files, what you actually checked, and any remaining uncertainty. A link check does not establish that an install works. Avoid a process report when the user only asked for copy.
