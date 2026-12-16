@@ -1,6 +1,6 @@
 ---
 name: repo-docs
-description: Write, review, or reorganize GitHub repository documentation, including README and About copy, quickstarts, FAQs, contribution guides, release notes, and issue or PR handoffs. Select, audit, or configure GitHub repository topics. Use for GitHub Markdown layouts, bilingual docs, or ADHD-friendly project instructions. 适用于仓库文档、README 排版、GitHub Topics 选取与配置、开源项目文案、发布说明与协作交接。Skip general copywriting and implementation work.
+description: Initialize, review, or reorganize GitHub repository documentation. Check README logos, badges and changelogs. Write About copy, quickstarts, FAQs, contribution guides, release notes, and issue or PR handoffs. Select, audit, or configure GitHub Topics. Use for GitHub Markdown, bilingual docs, or ADHD-friendly instructions. 适用于仓库初始化与验收、整仓文档完善、README 排版、Logo、徽章、变更日志、GitHub Topics 和协作交接。Skip general copywriting and implementation work.
 license: MIT
 ---
 
@@ -14,6 +14,12 @@ Help a reader reach one real outcome and find their place again after an interru
 - **Draft** when asked for copy or a plan. Return the actual requested text or outline in chat. Treat About text, issue replies, and release announcements as drafts unless the user also asks to publish.
 - **GitHub Topics** are repository metadata. Suggest or audit them in chat by default. Only change them when the user authorizes configuration for the target repository and applicable rules allow it. A README edit alone gives no such permission.
 - **Edit** when asked to make changes. Patch the requested files in their existing structure. Preserve working links, anchors, notices, examples and translations. If a generated file needs editing, find the source first. Keep unrelated changes out of the diff.
+
+## Initialize or complete repository documentation
+
+For a new repository, a documentation overhaul, or a request to complete an existing repository, follow the [initialization and acceptance checklist](references/repository-checklist.md). By default, create or repair the root `README.md`, a visible logo and linked badges in each root README language, and a linked `Changelog.md`. Respect explicit exclusions and existing equivalents.
+
+Use the same acceptance checks for a repository audit, even for one repository. Keep reviews read-only and drafts in chat. For a targeted edit, check only the requested scope. Documentation work alone does not authorize publishing, changing repository settings, or choosing a license.
 
 ## Establish the facts
 
@@ -41,5 +47,6 @@ Report coverage with denominators. For example, adding Topics to 3 repositories 
 1. **First use.** Can a newcomer see the outcome, the prerequisite, one next action and a visible success condition? For reference material, try finding a specific option or error instead.
 2. **Recovery.** Can someone resume from a heading without rereading the discussion? Keep warnings next to the action they govern. Put optional depth behind a descriptive link or disclosure.
 3. **Accuracy.** Recheck changed claims, relative paths from each file, heading anchors, example inputs and outputs, and language switches. Review rendered Markdown when layout matters. Read the final diff before reporting edits.
+4. **Repository acceptance.** For initialization, full refreshes and audits, report the README, logo, badges and changelog separately. Identify omissions and unverified checks even when the link check passes.
 
 Return the result first. For edits, name the changed files, what you actually checked, and any remaining uncertainty. A link check does not establish that an install works. Avoid a process report when the user only asked for copy.

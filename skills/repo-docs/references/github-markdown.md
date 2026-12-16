@@ -18,7 +18,7 @@ Leave a blank line before returning to Markdown. Use a short language row with t
 
 ## Project logo
 
-Check the first screen of each README language. A banner, screenshot or icon elsewhere in the repository does not establish that the header shows a logo. Reuse the project's own mark when available. If an original mark is requested, prefer a small, readable design that also works on dark backgrounds. Keep its file in the repository and use a relative path. Verify the rendered size, image path and alternative text. Keep a searchable project title.
+Check the first screen of each root README language. A banner, screenshot or icon elsewhere in the repository does not establish that the header shows a logo. Reuse the project's own mark when available. During [initialization or a full refresh](repository-checklist.md), create a small original project mark if none exists. Keep its file in the repository and use a relative path. Verify the rendered size, image path, alternative text and contrast on light and dark backgrounds. Keep a searchable project title.
 
 ## Badges and links
 
@@ -32,7 +32,7 @@ The example shows how to nest a badge in a link for a project that already has a
 </a>
 ```
 
-Prefer plain text if remote badges are prohibited or noisy. An unlinked compatibility label can be more useful than a popularity counter.
+Use local badges for private projects or when outbound requests are restricted. A documentation project can link badges to a guide, its project status or a changelog. Keep essential directions readable with images disabled.
 
 ## Screenshots, thumbnails and animated demonstrations
 

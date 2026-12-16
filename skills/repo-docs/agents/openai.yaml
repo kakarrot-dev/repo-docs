@@ -1,4 +1,4 @@
 interface:
   display_name: "Repo Docs"
-  short_description: "Write clear GitHub docs and resumable handoffs"
+  short_description: "Initialize, review and verify GitHub repository docs"
   default_prompt: "Use $repo-docs to review this README from a new user’s perspective and suggest a clearer first step."

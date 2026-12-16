@@ -9,7 +9,7 @@
 
 Repo Docs is a skill that checks instructions against the files in your repository. It can also write a quickstart or turn a long issue thread into a handoff someone can resume tomorrow.
 
-[Install](#install) · [First review](#first-review) · [Other examples](#other-ways-to-use-it)
+[Install](#install) · [First review](#first-review) · [Initialize a repository](#initialize-a-repository) · [Other examples](#other-ways-to-use-it) · [Changelog](Changelog.md)
 
 ## What a review catches
 
@@ -74,6 +74,17 @@ Expect a review in chat with the most important issue first, a suggested fix and
 If the list shows no entry for your agent, check the project directory, scope and agent flag. If the entry is present, reopen the project in your agent. See the [installer options](https://github.com/vercel-labs/skills), [Codex skills](https://developers.openai.com/codex/skills/) or [Claude Code skills](https://code.claude.com/docs/en/skills).
 
 </details>
+
+## Initialize a repository
+
+In a new or existing project, ask your agent to make the changes.
+
+```text
+$repo-docs Initialize the repository documentation. Check what a first-time
+reader sees and report any gaps. Keep the changes local.
+```
+
+The [checklist](skills/repo-docs/references/repository-checklist.md) covers the root README, a project logo, linked badges and `Changelog.md`. Existing marks and changelog names are reused. For private projects, badge images stay in the repository. The agent checks each README language separately and reports which checks it could run. A review stays read-only, and a small edit stays within the section you named.
 
 ## Other ways to use it
 

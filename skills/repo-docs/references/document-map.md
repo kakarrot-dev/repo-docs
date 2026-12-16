@@ -17,7 +17,7 @@ These are choices for different jobs. Keep the project's existing names, locatio
 
 Read only as far as the first copy button. If a reader could install for the wrong platform, client or scope, move that choice above the command. Keep each alternative independently copyable. After the command, show one way to check the result in the same scope.
 
-For collections, lead with the items people came to browse. For visual tools, a preview can be more persuasive than a feature list. For an existing expert audience, preserve quick access to the reference. Do not require a logo, hero, sponsorship block, translations or a fixed section order.
+For collections, lead with the items people came to browse. For visual tools, a preview can be more persuasive than a feature list. For an existing expert audience, preserve quick access to the reference. Apply the [repository defaults](repository-checklist.md) to initialization and full refreshes. Keep banners, sponsorship, new translations and section order optional.
 
 ## Separate following along from looking up
 
@@ -38,7 +38,8 @@ When a page grows, move exhaustive options or rare exceptions to the closest exi
 - **AGENTS.md** explains non-obvious project decisions, which source generates which file, and which check matches a change. Link to detailed rules only if they exist. Keep personal machine preferences out of shared files.
 - **Issue templates** ask for the observed behavior, minimal reproduction, expected outcome and relevant environment. Offer a separate field for optional redacted logs. A feature request needs a use case and desired behavior. Preserve YAML frontmatter, form IDs and label spelling when editing.
 - **PR templates** ask what changed and why, how it was tested, and any change in risk. Leave verification boxes empty until someone performs the check.
-- **Release notes** start from the delivered version and group by user-visible outcome. Give the affected platform and migration step when needed. Compare with the previous published artifact. Keep an existing changelog or release workflow intact.
+- **Changelog.md** records user-visible changes over time. Link it from each root README. Reuse the existing filename and release workflow where present.
+- **Release notes** start from the delivered version and group by user-visible outcome. Give the affected platform and migration step when needed. Compare with the previous published artifact.
 - **SECURITY.md, CODE_OF_CONDUCT.md, LICENSE and notices** carry project decisions. Keep exact terms and existing reporting routes. Do not invent a contact, response deadline or license just to complete a layout.
 
 ## One path through a hypothetical image tool

@@ -9,7 +9,7 @@
 
 Repo Docs 是一个对照仓库文件检查文档的技能。你也可以让它写一份上手指南，或把很长的 Issue 讨论整理成明天还能接着做的交接说明。
 
-[安装](#安装) · [首次审查](#首次审查) · [更多用法](#还可以怎么用)
+[安装](#安装) · [首次审查](#首次审查) · [初始化仓库](#初始化仓库) · [更多用法](#还可以怎么用) · [变更日志](Changelog.md)
 
 ## 先看一次只读审查
 
@@ -74,6 +74,16 @@ $repo-docs 对照仓库检查 README 的安装命令、链接和徽章。
 如果列表里没有对应条目，先核对项目目录、安装范围和客户端参数。如果已经列出，重新打开项目再试。可查阅[安装工具说明](https://github.com/vercel-labs/skills)、[Codex 技能文档](https://developers.openai.com/codex/skills/)或 [Claude Code 技能文档](https://code.claude.com/docs/en/skills)。
 
 </details>
+
+## 初始化仓库
+
+在新项目或已有仓库里，可以让助手直接动手。
+
+```text
+$repo-docs 初始化仓库文档，检查新读者打开首页能看到什么，列出还没通过的检查。只在本地修改。
+```
+
+[初始化与验收清单](skills/repo-docs/references/repository-checklist.md)默认包括根目录 README、项目 Logo、可点击的徽章和 `Changelog.md`。已有标志和变更日志会沿用，私有项目的徽章保存在仓库内。助手会逐个检查各语言首页，说明完成了哪些验证。只要求审查时保留文件原样，局部修改也只处理指定范围。
 
 ## 还可以怎么用
 
