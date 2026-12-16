@@ -1,10 +1,10 @@
 ---
-name: repo-docs
+name: repopress
 description: Plan a repository's complete root layout and draft its GitHub About description, README.md and AGENTS.md from a project brief or existing files. Use for repository initialization, documentation refreshes and reviews of the root layout or homepage. 根据项目介绍或现有仓库规划完整根目录，撰写仓库简介、README.md 和 AGENTS.md。适用于仓库初始化、完善仓库说明及检查 Logo、徽章和 Topics。只做规划与说明，不实现业务功能。
 license: MIT
 ---
 
-# Repo Docs
+# RepoPress
 
 Start with what the project does, who uses it and what they get. Work in the user's language and keep the project's terminology.
 
@@ -33,7 +33,7 @@ Follow the [acceptance checklist](references/repository-checklist.md) for root p
 
 Check **the logo and linked badges in each root README language** and **live GitHub Topics for each repository**. For each of the three, give the current state, a concrete recommendation and a reason, even when keeping the current setup. Mark unavailable evidence unverified. A missing check or recommendation leaves acceptance incomplete.
 
-Use the [visual guide](references/github-markdown.md) for Claude Cream logo colors and badge checks, the [Topics guide](references/github-topics.md) for supported terms and the [language guide](references/voice-and-handoffs.md) for bilingual copy.
+Use the [visual guide](references/github-markdown.md) for Inkshade logo colors and badge checks, the [Topics guide](references/github-topics.md) for supported terms and the [language guide](references/voice-and-handoffs.md) for bilingual copy.
 
 ## Apply only on explicit request
 

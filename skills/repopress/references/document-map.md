@@ -24,7 +24,7 @@ field-notes/
 
 **Check the scope.** Read the root file when available. Verify paths and commands against the project. Preserve valid rules and exceptions. Keep directory-specific rules local. A nested file alone does not cover the root. [Codex loads at most one instruction file per directory](https://learn.chatgpt.com/docs/agent-configuration/agents-md). Flag any nonempty `AGENTS.override.md` that takes precedence over the root file and leave the override alone.
 
-**Choose a short format.** Repo Docs requires the draft. [AGENTS.md uses ordinary Markdown with no fixed fields](https://agents.md/#faq). The [Codex CLI `/init` prompt](https://github.com/openai/codex/blob/main/codex-rs/tui/assets/prompt_for_init_command.md) asks for the title `# Repository Guidelines`, descriptive headings and roughly 200–400 words. Adapt the length, language and headings to the project. Use short, actionable instructions and put paths and commands in backticks.
+**Choose a short format.** RepoPress requires the draft. [AGENTS.md uses ordinary Markdown with no fixed fields](https://agents.md/#faq). The [Codex CLI `/init` prompt](https://github.com/openai/codex/blob/main/codex-rs/tui/assets/prompt_for_init_command.md) asks for the title `# Repository Guidelines`, descriptive headings and roughly 200–400 words. Adapt the length, language and headings to the project. Use short, actionable instructions and put paths and commands in backticks.
 
 **Write for the next agent.** Following [OpenAI's best practices](https://learn.chatgpt.com/guides/best-practices), select the details that change how someone works in this repository.
 

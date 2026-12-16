@@ -20,7 +20,7 @@ Leave a blank line before returning to Markdown. Use a short language row with t
 
 Check the first screen of each root README language. A banner, screenshot or icon elsewhere in the repository does not establish that the header shows a logo. Reuse the project's own mark unless a redesign is requested.
 
-For a new logo, choose one recognizable symbol from the project's purpose. Use the [Claude Cream tokens](https://github.com/kakarrot-dev/claude-cream/blob/main/tokens/tokens.json) by default. The `colors.light` values are warm ivory `canvas` (`#f5f3e9`), charcoal `ink` (`#29271d`) and amber `primary` (`#b7791f`). Use the palette with an original silhouette that remains legible at small sizes. Follow explicit project branding when provided.
+For a new logo, choose one recognizable symbol from the project's purpose. Use the [Inkshade tokens](https://github.com/kakarrot-dev/inkshade/blob/main/tokens/tokens.json) by default. The `colors.light` values are warm ivory `canvas` (`#f5f3e9`), charcoal `ink` (`#29271d`) and amber `primary` (`#b7791f`). Use the palette with an original silhouette that remains legible at small sizes. Follow explicit project branding when provided.
 
 In a plan, describe the motif, colors and intended placement. On an explicit request to create the logo or apply the plan, save the mark in the project's assets directory, such as `.github/assets/logo.svg`. Use a relative path, meaningful alternative text and a searchable project title. Verify the rendered size and contrast on light and dark backgrounds.
 

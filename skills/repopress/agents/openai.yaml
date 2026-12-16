@@ -1,0 +1,4 @@
+interface:
+  display_name: "RepoPress"
+  short_description: "Plan the root layout and draft About, README.md and AGENTS.md"
+  default_prompt: "Use $repopress to plan this repository’s root layout, check the root AGENTS.md and draft its GitHub About description, README.md and AGENTS.md in chat."

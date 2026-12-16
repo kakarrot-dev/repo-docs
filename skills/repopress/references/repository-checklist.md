@@ -13,7 +13,7 @@ Use this checklist for each repository. Return the plan and drafts in chat by de
 
 ## Check the logo, badges and Topics
 
-- [ ] **Logo.** Check the first screen of each root README. Reuse the project mark or propose an original [Claude Cream design](github-markdown.md#project-logo) based on what the project does. Include a relative asset path, display size and meaningful alt text. Generate the asset only when requested or when applying the full plan.
+- [ ] **Logo.** Check the first screen of each root README. Reuse the project mark or propose an original [Inkshade design](github-markdown.md#project-logo) based on what the project does. Include a relative asset path, display size and meaningful alt text. Generate the asset only when requested or when applying the full plan.
 - [ ] **Badges.** Recommend a small set of linked badges beside or below the title. Prefer facts the reader can verify at the destination. With no release or CI, suggest actual documentation or the changelog. Use local assets for private repositories. Never invent a status, license, version, build or coverage figure.
 - [ ] **GitHub Topics.** Read the current Topics on the target repository and compare them with its actual features, examples and supported platforms. Follow the [Topics guide](github-topics.md) to recommend what to keep, add or remove. If there is no remote or the current set is unreadable, mark it unverified and suggest safe candidates from local evidence. Only change Topics with authorization for that repository, then verify the saved set.
 
