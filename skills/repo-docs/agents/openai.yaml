@@ -1,4 +1,4 @@
 interface:
   display_name: "Repo Docs"
-  short_description: "Plan the repository root and draft its About and README"
-  default_prompt: "Use $repo-docs to plan this repository’s complete root layout and draft its GitHub About description and README in chat."
+  short_description: "Plan the root layout and draft About, README.md and AGENTS.md"
+  default_prompt: "Use $repo-docs to plan this repository’s root layout, check the root AGENTS.md and draft its GitHub About description, README.md and AGENTS.md in chat."

@@ -5,6 +5,8 @@ Use this checklist for each repository. Return the plan and drafts in chat by de
 ## Plan the root and write the copy
 
 - [ ] **Root tree.** Account for all top-level project entries and explain their roles. Separate existing paths from proposals. If only a brief is available, design a complete proposed layout from the project's purpose.
+- [ ] **Root AGENTS.md check.** Include `AGENTS.md` in the root tree. Report whether it is current, needs changes or is missing, with a reason. If the root or file is unavailable for inspection, mark it unverified and use the available project evidence.
+- [ ] **AGENTS.md draft.** Deliver the [complete project instructions](document-map.md#root-agentsmd) for each repository, including any existing rules that still apply. Supply the full text even if unchanged or only a brief is available.
 - [ ] **About.** Supply a one-sentence GitHub description that tells the intended reader what the project does.
 - [ ] **README.** Supply a complete Markdown draft. Show a searchable title, what is available now, the first action and how to recognize success. Keep working navigation and language switches. Check the draft against the [root tree](document-map.md).
 - [ ] **History.** Keep the existing changelog filename and release workflow. If missing, plan a root `Changelog.md`. Link it from each root README once it exists. Record only real changes and supported release dates.
@@ -17,8 +19,9 @@ Use this checklist for each repository. Return the plan and drafts in chat by de
 
 ## Accept the result
 
-Check the available evidence. With only a brief, report the three recommendations alongside the plan and mark the existing setup unverified. A proposal cannot establish that a file exists or renders correctly.
+Check the available evidence. With only a brief, supply the `AGENTS.md` draft and the logo, badge and Topics recommendations alongside the plan. Mark the existing setup unverified. A proposal cannot establish that a file exists or renders correctly.
 
+- [ ] **AGENTS.md acceptance.** For every root plan, initialization or full refresh, verify the root entry, status report and complete draft. Match its paths, editing rules and verification steps to the tree and README. A filename, outline or list of changes alone leaves acceptance incomplete.
 - [ ] **Per language**, inspect the rendered first screen. Confirm the title, logo, badges and next action are visible. Check legibility at narrow widths and on light and dark backgrounds. Distinguish local previews from a live GitHub check.
 - [ ] **Per image**, verify the source resolves, renders at the intended size and has useful alt text. Check each badge target separately and compare the claim with its source. Check for external requests that disclose private details.
 - [ ] **Per repository**, follow the first action and the changelog link. Check exact path case, anchors, language switches and moved references. Verify history is preserved, with no duplicate changelog, repeated entry or invented release. Review the final diff for unrelated changes.

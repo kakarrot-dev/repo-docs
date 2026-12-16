@@ -1,8 +1,8 @@
-# Plan the repository root and homepage
+# Plan the repository root, homepage and agent instructions
 
 ## Complete root tree
 
-Show one proposed tree in a `text` block. Account for every existing top-level project entry, including tracked dotfiles and configuration. Exclude Git internals, local caches, dependencies installed on the machine and secrets. Label each entry as existing, proposed or a proposed move. If there are no files, label the entire tree as proposed.
+Show one proposed tree in a `text` block. Always include `AGENTS.md` at the root. Account for every existing top-level project entry, including tracked dotfiles and configuration. Exclude Git internals, local caches, dependencies installed on the machine and secrets. Label each entry as existing, proposed or a proposed move. If there are no files, label the entire tree as proposed.
 
 Explain the purpose of each entry. Expand a directory only where the reader needs a path, such as the runnable example or logo. Preserve existing framework conventions. If a move would affect imports, build scripts or published links, name those dependencies in the plan.
 
@@ -13,10 +13,42 @@ For example, a proposed root for a collection of printable field notes might loo
 ```text
 field-notes/
 ├── README.md          How to choose and print a field sheet
+├── AGENTS.md          How to edit sheets and check print layout
 ├── sheets/            Printable observation sheets
 ├── examples/          Completed sheets for first-time observers
 ├── .github/assets/    Project logo used by the README
 └── Changelog.md       Changes to the sheets
+```
+
+## Root AGENTS.md
+
+**Check the scope.** Read the root file when available. Verify paths and commands against the project. Preserve valid rules and exceptions. Keep directory-specific rules local. A nested file alone does not cover the root. [Codex loads at most one instruction file per directory](https://learn.chatgpt.com/docs/agent-configuration/agents-md). Flag any nonempty `AGENTS.override.md` that takes precedence over the root file and leave the override alone.
+
+**Choose a short format.** Repo Docs requires the draft. [AGENTS.md uses ordinary Markdown with no fixed fields](https://agents.md/#faq). The [Codex CLI `/init` prompt](https://github.com/openai/codex/blob/main/codex-rs/tui/assets/prompt_for_init_command.md) asks for the title `# Repository Guidelines`, descriptive headings and roughly 200–400 words. Adapt the length, language and headings to the project. Use short, actionable instructions and put paths and commands in backticks.
+
+**Write for the next agent.** Following [OpenAI's best practices](https://learn.chatgpt.com/guides/best-practices), select the details that change how someone works in this repository.
+
+- Name the project's purpose and the paths to edit. Distinguish sources from generated outputs.
+- Describe the conventions and boundaries that matter for common changes. Include commit and review rules only when supported by the project.
+- Pair each relevant build, run, test or lint command with where to run it and what success looks like. With only a brief, use the proposed paths and concrete manual checks.
+- Link to existing task-specific guides when needed. Leave out personal settings, private paths, secrets, temporary task notes and placeholder sections.
+
+For the proposed field notes collection above, a complete draft could be this short.
+
+```markdown
+# Field notes
+
+This collection helps observers record sightings on printed sheets.
+
+## Editing a sheet
+
+- Keep blank forms in `sheets/` and completed samples in `examples/`.
+- When adding or renaming a field, update the matching sample and any instructions in `README.md` that mention it.
+
+## Checking a change
+
+- Compare the blank form with its sample. Every sample value should have a matching field.
+- Open print preview. Check that labels fit and each field has room for a handwritten entry.
 ```
 
 ## The front door
@@ -52,7 +84,6 @@ When a page grows, move exhaustive options or rare exceptions to the closest exi
 ## Maintainers and contributors
 
 - **CONTRIBUTING.md** gives a development setup, frequent checks and one recommended sequence before a PR. Mark commands that modify files. Keep end-user installation separate.
-- **AGENTS.md** explains non-obvious project decisions, which source generates which file, and which check matches a change. Link to detailed rules only if they exist. Keep personal machine preferences out of shared files.
 - **Issue templates** ask for the observed behavior, minimal reproduction, expected outcome and relevant environment. Offer a separate field for optional redacted logs. A feature request needs a use case and desired behavior. Preserve YAML frontmatter, form IDs and label spelling when editing.
 - **PR templates** ask what changed and why, how it was tested, and any change in risk. Leave verification boxes empty until someone performs the check.
 - **Changelog.md** records user-visible changes over time. Link it from each root README. Reuse the existing filename and release workflow where present.
