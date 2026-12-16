@@ -4,6 +4,8 @@
 
 ## 2026-12-16
 
+- A project description now gives you a complete root directory plan, GitHub About copy and a full README in chat. Repo Docs writes files only when explicitly requested.
+- The new Repo Docs logo pairs a directory tree with an open book. New logo proposals use the Claude Cream palette by default.
 - Every initialization and full documentation refresh now requires a check and a recommendation for the logo and linked badges in each root README language and for GitHub Topics on each repository. Changing Topics still requires authorization.
-- Repository initialization and full documentation refreshes now include a root README, a project logo, linked badges and a changelog by default. Existing changelog filenames and release workflows are preserved.
+- Repository plans include a root README, a project logo, linked badges and a changelog. Existing changelog filenames and release workflows are preserved.
 - The [acceptance checklist](skills/repo-docs/references/repository-checklist.md) covers single repositories and collections. It separates checks for each README language, image, link target and changelog entry. Reviews remain read-only.
