@@ -53,7 +53,7 @@ npx skills add kakarrot-dev/repo-docs --skill repo-docs -g -a codex -a claude-co
 
 </details>
 
-**Check the installation.** Run `npx skills list` in the same project or `npx skills list -g` for a global install. Look for `repo-docs` and the agent you chose.
+**Check the installation.** Run `npx skills list -p` from the project root or `npx skills list -g` for a global install. Look for `repo-docs` and the agent you chose. If you see `not linked`, check the installation path and see if your agent can find the skill in a new session.
 
 ## First plan
 
@@ -86,8 +86,17 @@ If the list shows no entry for your agent, check the project directory, scope an
 
 Once you like the plan, name the files you want the agent to write. For example, you can start with the homepage.
 
+**Codex**
+
 ```text
 $repo-docs Apply the plan by creating .github/assets/logo.svg and writing
+README.md with the logo at the top. Leave all other files unchanged.
+```
+
+**Claude Code**
+
+```text
+/repo-docs Apply the plan by creating .github/assets/logo.svg and writing
 README.md with the logo at the top. Leave all other files unchanged.
 ```
 

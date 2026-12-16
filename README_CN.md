@@ -53,7 +53,7 @@ npx skills add kakarrot-dev/repo-docs --skill repo-docs -g -a codex -a claude-co
 
 </details>
 
-**确认安装成功。** 在刚才的项目里运行 `npx skills list`，全局安装则用 `npx skills list -g`。列表里应该能看到 `repo-docs` 和你选的客户端。
+**确认安装成功。** 在项目根目录运行 `npx skills list -p`，全局安装则用 `npx skills list -g`。列表里应该能看到 `repo-docs` 和你选的客户端。如果显示 `not linked`，请核对安装路径，并在客户端新建会话，确认能否找到技能。
 
 ## 首次规划
 
@@ -84,8 +84,16 @@ $repo-docs 小院日历是一套给阳台种菜的人用的月度记录表，打
 
 确定方案后，说明要写入哪些文件。例如只想先更新首页，可以这样说。
 
+**Codex**
+
 ```text
 $repo-docs 按刚才的方案生成 .github/assets/logo.svg，把它放在 README.md 开头并写入正文。其他文件保持原样。
+```
+
+**Claude Code**
+
+```text
+/repo-docs 按刚才的方案生成 .github/assets/logo.svg，把它放在 README.md 开头并写入正文。其他文件保持原样。
 ```
 
 每次初始化仓库或完善整仓文档时，**根目录 AGENTS.md、Logo、徽章和 GitHub Topics** 都是[必选验收项](skills/repo-docs/references/repository-checklist.md)。
