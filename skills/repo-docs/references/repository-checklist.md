@@ -1,20 +1,23 @@
 # Repository initialization and acceptance
 
-Use this checklist for one repository or many. Apply the defaults to authorized initialization and full documentation refreshes. In a review, report gaps without editing. For a plan, describe the proposed files in chat. A narrow fix such as correcting one command stays narrow.
+Use this checklist for each repository. Return the plan and drafts in chat by default. Write only when the user explicitly requests file changes. Keep reviews read-only and targeted edits narrow.
 
-## Initialize or refresh
+## Plan the root and write the copy
 
-- [ ] **Inventory.** Check the target repository, branch, audience, visibility, project guidance, generated sources and current changes. Locate all root README languages, existing marks, badges, release automation and changelog variants before adding files.
-- [ ] **Homepage.** Create or update `README.md`. Show a searchable title, what is available now, the first action and how to recognize success. For a documentation repository, link to a real example. Keep working navigation and language switches.
-- [ ] **Logo.** Put the project mark in the first screen of each root README. Reuse an existing mark or create a simple original one in the project's assets directory, such as `.github/assets/logo.svg`. Use relative paths, a clear size and meaningful alt text. Avoid implying an official endorsement.
-- [ ] **Badges.** Place a small set of linked badges beside or below the title. Prefer facts the reader can verify at the destination. With no release or CI, link to actual documentation or the changelog. Use local assets for private repositories. Never invent a status, license, version, build or coverage figure.
-- [ ] **History.** Use the existing changelog and exact filename, including `CHANGELOG.md`, or create `Changelog.md` at the root. Link it from each root README. Preserve previous entries and generated workflows. Describe actual changes once, newest first, using the project’s date or unreleased convention. Only use release numbers and dates supported by evidence.
+- [ ] **Root tree.** Account for all top-level project entries and explain their roles. Separate existing paths from proposals. If only a brief is available, design a complete proposed layout from the project's purpose.
+- [ ] **About.** Supply a one-sentence GitHub description that tells the intended reader what the project does.
+- [ ] **README.** Supply a complete Markdown draft. Show a searchable title, what is available now, the first action and how to recognize success. Keep working navigation and language switches. Check the draft against the [root tree](document-map.md).
+- [ ] **History.** Keep the existing changelog filename and release workflow. If missing, plan a root `Changelog.md`. Link it from each root README once it exists. Record only real changes and supported release dates.
+
+## Check the logo, badges and Topics
+
+- [ ] **Logo.** Check the first screen of each root README. Reuse the project mark or propose an original [Claude Cream design](github-markdown.md#project-logo) based on what the project does. Include a relative asset path, display size and meaningful alt text. Generate the asset only when requested or when applying the full plan.
+- [ ] **Badges.** Recommend a small set of linked badges beside or below the title. Prefer facts the reader can verify at the destination. With no release or CI, suggest actual documentation or the changelog. Use local assets for private repositories. Never invent a status, license, version, build or coverage figure.
 - [ ] **GitHub Topics.** Read the current Topics on the target repository and compare them with its actual features, examples and supported platforms. Follow the [Topics guide](github-topics.md) to recommend what to keep, add or remove. If there is no remote or the current set is unreadable, mark it unverified and suggest safe candidates from local evidence. Only change Topics with authorization for that repository, then verify the saved set.
-- [ ] **Other files and metadata.** Check whether setup, contribution, agent or security guidance is needed. Preserve notices and licenses. Suggest About copy when relevant. Editing files does not grant permission to change metadata or publish.
-
-Follow the [visual guide](github-markdown.md) for layout and the [document map](document-map.md) for file roles. Respect explicit user choices. If a default conflicts with project guidance or cannot be verified, document the exception and complete the rest.
 
 ## Accept the result
+
+Check the available evidence. With only a brief, report the three recommendations alongside the plan and mark the existing setup unverified. A proposal cannot establish that a file exists or renders correctly.
 
 - [ ] **Per language**, inspect the rendered first screen. Confirm the title, logo, badges and next action are visible. Check legibility at narrow widths and on light and dark backgrounds. Distinguish local previews from a live GitHub check.
 - [ ] **Per image**, verify the source resolves, renders at the intended size and has useful alt text. Check each badge target separately and compare the claim with its source. Check for external requests that disclose private details.
@@ -23,6 +26,6 @@ Follow the [visual guide](github-markdown.md) for layout and the [document map](
   - **Logo** per root README language. Identify the asset to use and where to display it.
   - **Badges** per root README language. Give the count checked versus present, including zero. Name useful badges and their link targets.
   - **GitHub Topics** per repository. Report the live set or mark it unverified. Give a copyable, space-separated list of proposed terms or explain why no terms are safe and accurate.
-- [ ] **Report coverage.** Report the changelog path, entry and link status. Distinguish verified, missing, broken, deliberately omitted and unverified items. A source check alone cannot establish visual success.
+- [ ] **Report coverage.** Report the changelog path, entry and link status. Distinguish verified, missing, broken, deliberately omitted and unverified items. A source check alone cannot establish visual success. Across repositories, give counts against the full scope, counting README languages separately from repositories.
 
-When a required item fails, fix it within the authorized scope and repeat the affected check. For reviews or unresolved gaps, name the specific file and the smallest remaining action.
+Before writing, confirm the target repository, branch, project guidance and current changes. When applying the plan, fix failed checks within the authorized scope and repeat the affected check. For reviews or unresolved gaps, name the affected path or setting and the smallest remaining action.

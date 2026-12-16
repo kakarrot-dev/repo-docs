@@ -1,12 +1,29 @@
-# Match the file to the reader
+# Plan the repository root and homepage
 
-These are choices for different jobs. Keep the project's existing names, locations and working navigation. Start with the smallest edit that removes a real obstacle. A small repository can keep the whole journey on one page.
+## Complete root tree
+
+Show one proposed tree in a `text` block. Account for every existing top-level project entry, including tracked dotfiles and configuration. Exclude Git internals, local caches, dependencies installed on the machine and secrets. Label each entry as existing, proposed or a proposed move. If there are no files, label the entire tree as proposed.
+
+Explain the purpose of each entry. Expand a directory only where the reader needs a path, such as the runnable example or logo. Preserve existing framework conventions. If a move would affect imports, build scripts or published links, name those dependencies in the plan.
+
+Choose entries from the project's actual work. A library may need source, tests and a package manifest. A collection may only need its index and the material it organizes. Include a place for documentation, examples, assets and history where useful. Avoid empty scaffolding and files that imply an undecided tool, license or policy.
+
+For example, a proposed root for a collection of printable field notes might look like this.
+
+```text
+field-notes/
+├── README.md          How to choose and print a field sheet
+├── sheets/            Printable observation sheets
+├── examples/          Completed sheets for first-time observers
+├── .github/assets/    Project logo used by the README
+└── Changelog.md       Changes to the sheets
+```
 
 ## The front door
 
 **About.** Lead with what someone can do or get. Mention platform or audience when it changes the decision to try it. [Choose GitHub Topics](github-topics.md) for searchable terms such as the task, file format, or platform. Check that a linked homepage is actually maintained.
 
-**README.** Aim for a reader to recognize the product and find a first action within about 30 seconds. Keep an example that proves the result even if it takes space.
+**README.** Write the actual page, including its title, purpose, first use, expected result and a short guide to the relevant paths. Give a concrete example. For a concept, describe the intended workflow in plain language and identify its stage. Omit unsupported commands and links to files that do not yet exist. Keep pending setup decisions in the plan.
 
 | Reader question | Useful evidence |
 | --- | --- |
@@ -17,7 +34,7 @@ These are choices for different jobs. Keep the project's existing names, locatio
 
 Read only as far as the first copy button. If a reader could install for the wrong platform, client or scope, move that choice above the command. Keep each alternative independently copyable. After the command, show one way to check the result in the same scope.
 
-For collections, lead with the items people came to browse. For visual tools, a preview can be more persuasive than a feature list. For an existing expert audience, preserve quick access to the reference. Apply the [repository defaults](repository-checklist.md) to initialization and full refreshes. Keep banners, sponsorship, new translations and section order optional.
+For collections, lead with the items people came to browse. For visual tools, a preview can be more persuasive than a feature list. For an existing expert audience, preserve quick access to the reference. Apply the [acceptance checks](repository-checklist.md) to initialization and full refreshes. Keep banners, sponsorship, new translations and section order optional.
 
 ## Separate following along from looking up
 
